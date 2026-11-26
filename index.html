@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FORGE BRANDS is a creative branding and design studio crafting distinctive identities, 2D design and 3D visual experiences.">
+  <meta name="theme-color" content="#080808">
+  <title>FORGE BRANDS — We Shape Ideas. We Forge Identities.</title>
+  <style>
+    :root{--orange:#f47721;--black:#080808;--white:#f7f5f2;--muted:#a7a29d;--line:rgba(255,255,255,.15);--max:1240px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.5}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);font-weight:700}.section{padding:112px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}.section-head h2{font-size:clamp(2.5rem,6vw,5.4rem);line-height:.94;letter-spacing:-.065em;margin:14px 0 0;max-width:800px}.section-head p{max-width:330px;color:var(--muted);margin:0}
+    header{position:fixed;z-index:20;top:0;left:0;right:0;background:rgba(8,8,8,.82);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-.06em;font-size:1.35rem}.brand-mark{color:var(--orange);font-size:1.55rem}.brand small{display:block;font-size:.52rem;letter-spacing:.45em;text-align:right;margin-top:-5px;font-weight:500}.navlinks{display:flex;gap:30px;align-items:center;font-size:.85rem;color:#ddd}.navlinks a:hover{color:var(--orange)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;background:var(--orange);color:#111;font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--orange);transition:.25s}.nav-cta:hover,.btn:hover{background:transparent;color:var(--orange)}.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:9px 12px}
+    .hero{min-height:100vh;padding:150px 0 70px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 42%,rgba(244,119,33,.17),transparent 34%),linear-gradient(130deg,#080808 48%,#111 100%)}.hero:after{content:"";position:absolute;width:570px;height:570px;border:1px solid rgba(244,119,33,.25);border-radius:50%;right:-100px;top:20%;box-shadow:0 0 0 55px rgba(244,119,33,.025),0 0 0 110px rgba(244,119,33,.02)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px;position:relative;z-index:1}.hero h1{font-size:clamp(4rem,10vw,9.5rem);line-height:.82;letter-spacing:-.09em;margin:24px 0 28px;font-weight:900}.hero h1 span{color:var(--orange)}.hero-copy{max-width:530px;color:#c5c1bc;font-size:1.05rem}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn.secondary{background:transparent;color:var(--white);border-color:rgba(255,255,255,.35)}.btn.secondary:hover{border-color:var(--orange);color:var(--orange)}.hero-art{min-height:440px;position:relative;display:grid;place-items:center;perspective:900px}.orb{width:min(370px,75vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 25%,#ffb16f 0,#f47721 24%,#a63c08 58%,#160b06 78%);box-shadow:inset -35px -35px 65px #080808,0 35px 100px rgba(244,119,33,.18);transform:rotate(-18deg) rotateY(-22deg);position:relative}.orb:before{content:"F";position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.9);font-size:17rem;font-weight:900;letter-spacing:-.12em;text-shadow:10px 20px 25px rgba(0,0,0,.3)}.orbit{position:absolute;width:440px;height:150px;border:2px solid rgba(255,255,255,.55);border-radius:50%;transform:rotate(-28deg)}.art-label{position:absolute;bottom:24px;right:5px;font-size:.7rem;letter-spacing:.18em;color:#bbb;text-transform:uppercase}
+    .ticker{background:var(--orange);color:#111;overflow:hidden;padding:15px 0;font-size:.78rem;font-weight:900;letter-spacing:.16em;white-space:nowrap}.ticker div{display:inline-block;min-width:200%;animation:marquee 25s linear infinite}.ticker span{padding:0 28px}@keyframes marquee{to{transform:translateX(-50%)}}
+    .intro{background:var(--white);color:#111}.intro .eyebrow{color:#c6530c}.intro-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px}.intro h2{font-size:clamp(2.8rem,6vw,6rem);letter-spacing:-.07em;line-height:.95;margin:0}.intro p{font-size:1.15rem;color:#555;max-width:650px}.intro strong{color:#111}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.service{padding:30px;min-height:260px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:.25s}.service:hover{background:#15110e}.service .num{color:var(--orange);font-size:.75rem;letter-spacing:.15em}.service h3{font-size:1.45rem;letter-spacing:-.04em;margin:35px 0 12px}.service p{color:var(--muted);font-size:.92rem;margin:0}.service .arrow{display:block;color:var(--orange);font-size:1.5rem;margin-top:22px}
+    .work{background:#111}.work-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}.project{position:relative;min-height:360px;overflow:hidden;background:#1b1b1b}.project:nth-child(2),.project:nth-child(3){min-height:300px}.project:nth-child(4){min-height:360px}.project-art{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden}.project-art:before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:var(--orange);filter:blur(1px);opacity:.95}.project:nth-child(2) .project-art:before{background:#f1eee9;width:60%;border-radius:5px;transform:rotate(18deg)}.project:nth-child(3) .project-art:before{background:linear-gradient(135deg,#f47721,#602408);width:80%;border-radius:20px;transform:rotate(-20deg)}.project:nth-child(4) .project-art:before{background:#f1eee9;width:62%;border-radius:0;transform:rotate(8deg)}.project-art b{position:relative;z-index:1;font-size:clamp(3rem,8vw,7rem);letter-spacing:-.1em;color:#111;text-shadow:0 8px 25px rgba(0,0,0,.12)}.project:nth-child(2) .project-art b,.project:nth-child(4) .project-art b{color:var(--orange)}.project-info{position:absolute;bottom:0;left:0;right:0;padding:25px;background:linear-gradient(transparent,rgba(0,0,0,.9));z-index:2}.project-info small{color:var(--orange);letter-spacing:.15em;text-transform:uppercase}.project-info h3{margin:5px 0 0;font-size:1.4rem}.portfolio-note{color:var(--muted);font-size:.8rem;margin-top:18px}
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{border-top:2px solid var(--orange);padding-top:20px}.step b{font-size:2.6rem;letter-spacing:-.07em;color:var(--orange)}.step h3{margin:16px 0 8px}.step p{color:var(--muted);font-size:.9rem}
+    .about-band{background:var(--orange);color:#111;padding:85px 0}.about-band .eyebrow{color:#111}.about-band h2{font-size:clamp(3rem,8vw,7.5rem);line-height:.88;letter-spacing:-.08em;max-width:950px;margin:20px 0}.about-band p{max-width:650px;font-size:1.08rem}
+    .contact{background:var(--white);color:#111}.contact .eyebrow{color:#c6530c}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}.contact h2{font-size:clamp(3rem,7vw,6rem);line-height:.9;letter-spacing:-.08em;margin:16px 0}.contact p{color:#555}.contact-form{display:grid;gap:14px}.contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:16px;border:1px solid #ccc;background:transparent;color:#111;font:inherit;outline:none}.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:var(--orange)}.contact-form textarea{min-height:130px;resize:vertical}.contact-form select option{color:#111}.contact-form .btn{cursor:pointer;justify-self:start}
+    footer{padding:38px 0;background:#080808}.footer-row{display:flex;justify-content:space-between;gap:25px;align-items:center}.footer-note{font-size:.75rem;color:var(--muted)}.footer-links{display:flex;gap:20px;font-size:.8rem;color:#ddd}.footer-links a:hover{color:var(--orange)}
+    @media(max-width:850px){.hero-grid,.intro-grid,.contact-grid{grid-template-columns:1fr}.hero-art{min-height:340px}.services-grid{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:repeat(2,1fr)}.work-grid{grid-template-columns:1fr 1fr}.section{padding:82px 0}.section-head{display:block}.section-head p{margin-top:20px}.intro-grid{gap:25px}}
+    @media(max-width:600px){.wrap{width:min(100% - 32px,var(--max))}.nav{height:70px}.menu{display:block}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;padding:22px 24px;background:#101010;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.navlinks.open{display:flex}.nav-cta{display:none}.hero{padding-top:120px}.hero h1{font-size:clamp(3.8rem,17vw,6rem)}.hero-art{min-height:300px}.orb{width:250px}.orb:before{font-size:12rem}.orbit{width:300px;height:110px}.services-grid,.work-grid,.process-grid{grid-template-columns:1fr}.service{min-height:220px}.project,.project:nth-child(n){min-height:300px}.footer-row{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}.section{padding:72px 0}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="FORGE BRANDS home"><span class="brand-mark">✳</span><span>FORGE<small>BRANDS</small></span></a>
+      <button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">MENU ☰</button>
+      <nav class="navlinks" id="navLinks">
+        <a href="#about">ABOUT</a><a href="#services">SERVICES</a><a href="#work">OUR WORK</a><a href="#process">PROCESS</a><a href="#contact">CONTACT</a>
+      </nav>
+      <a class="nav-cta" href="#contact">START A PROJECT ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Independent creative studio · 2D / 3D</div>
+          <h1>WE SHAPE<br><span>IDEAS.</span><br>WE FORGE<br>IDENTITIES.</h1>
+          <p class="hero-copy">We turn ambitious ideas into distinctive brand identities, compelling visuals and immersive 2D and 3D experiences.</p>
+          <div class="hero-actions"><a class="btn" href="#work">Explore our work ↗</a><a class="btn secondary" href="#contact">Start a project</a></div>
+        </div>
+        <div class="hero-art" aria-label="Abstract orange three-dimensional FORGE artwork">
+          <div class="orbit"></div><div class="orb"></div><div class="art-label">Ideas made visible / FORGE BRANDS</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div><span>BRAND IDENTITY</span>✳<span>2D DESIGN</span>✳<span>3D ARTISTRY</span>✳<span>DIGITAL EXPERIENCES</span>✳<span>VISUAL STORYTELLING</span>✳<span>BRAND IDENTITY</span>✳<span>2D DESIGN</span>✳<span>3D ARTISTRY</span>✳<span>DIGITAL EXPERIENCES</span>✳<span>VISUAL STORYTELLING</span>✳</div></div>
+
+    <section class="section intro" id="about">
+      <div class="wrap intro-grid">
+        <div><div class="eyebrow">01 / Who we are</div></div>
+        <div><h2>MORE THAN DESIGN.<br>WE BUILD <span style="color:var(--orange)">PERCEPTION.</span></h2>
+          <p>FORGE BRANDS is a creative branding and design studio driven by the power of ideas and visual storytelling. We bring together design thinking, graphic design and 3D artistry to create distinctive identities and compelling brand experiences.</p>
+          <p><strong>Every detail has a purpose. Every brand has a story. We make both impossible to ignore.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">02 / What we do</div><h2>CREATIVE POWER.<br>BUILT AROUND YOU.</h2></div><p>From the first spark of an idea to the final production-ready design, we bring brands to life across every touchpoint.</p></div>
+        <div class="services-grid">
+          <article class="service"><span class="num">01 / IDENTITY</span><h3>Brand Identity & Strategy</h3><p>Logo design, visual identity systems, brand guidelines, corporate identity and creative direction.</p><span class="arrow">↗</span></article>
+          <article class="service"><span class="num">02 / GRAPHIC DESIGN</span><h3>2D Graphic Design</h3><p>Posters, flyers, brochures, business cards, editorial layouts and marketing materials.</p><span class="arrow">↗</span></article>
+          <article class="service"><span class="num">03 / 3D ARTISTRY</span><h3>3D Design & Visualisation</h3><p>3D modelling, product rendering, CGI, 3D typography and expressive visual compositions.</p><span class="arrow">↗</span></article>
+          <article class="service"><span class="num">04 / DIGITAL</span><h3>Social Media & Digital</h3><p>Social media creatives, digital advertisements, campaign visuals and promotional content.</p><span class="arrow">↗</span></article>
+          <article class="service"><span class="num">05 / PRODUCT</span><h3>Packaging & Merchandise</h3><p>Product packaging, labels, branded merchandise and polished product presentations.</p><span class="arrow">↗</span></article>
+          <article class="service"><span class="num">06 / MOTION</span><h3>Motion Graphics</h3><p>Logo animation, animated typography, motion design and digital visual storytelling.</p><span class="arrow">↗</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">03 / Selected work</div><h2>MADE TO MAKE<br>AN IMPRESSION.</h2></div><p>A glimpse into the visual worlds we can build. Replace these concept visuals with your completed client and personal projects.</p></div>
+        <div class="work-grid">
+          <article class="project"><div class="project-art"><b>FORM.</b></div><div class="project-info"><small>Brand identity / Concept</small><h3>Identity in Form</h3></div></article>
+          <article class="project"><div class="project-art"><b>OBJECT</b></div><div class="project-info"><small>3D visualisation / Concept</small><h3>Objects of Desire</h3></div></article>
+          <article class="project"><div class="project-art"><b>MOVE</b></div><div class="project-info"><small>Digital campaign / Concept</small><h3>Make It Move</h3></div></article>
+          <article class="project"><div class="project-art"><b>PACK.</b></div><div class="project-info"><small>Packaging / Concept</small><h3>Designed to Stand Out</h3></div></article>
+        </div>
+        <p class="portfolio-note">Concept placeholders — replace with genuine FORGE BRANDS portfolio work before presenting these as completed projects.</p>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">04 / How we work</div><h2>FROM CONCEPT<br>TO CREATION.</h2></div><p>A thoughtful process keeps every project purposeful, collaborative and focused on the result.</p></div>
+        <div class="process-grid">
+          <article class="step"><b>01</b><h3>Discover</h3><p>We learn about your vision, audience, objectives and brand personality.</p></article>
+          <article class="step"><b>02</b><h3>Strategise</h3><p>We define the creative direction, visual concept and design approach.</p></article>
+          <article class="step"><b>03</b><h3>Create</h3><p>We transform ideas into compelling 2D and 3D visual solutions.</p></article>
+          <article class="step"><b>04</b><h3>Deliver</h3><p>We refine, present and prepare professional creative assets for use.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-band">
+      <div class="wrap"><div class="eyebrow">The FORGE mindset</div><h2>CREATIVITY WITH INTENTION. DESIGN WITH PURPOSE.</h2><p>We believe great design does more than attract attention. It gives ideas shape, gives brands character and creates connections that last.</p></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap contact-grid">
+        <div><div class="eyebrow">05 / Let's work together</div><h2>HAVE AN IDEA?<br>LET'S FORGE IT.</h2><p>Building a brand, refreshing an identity or looking for a creative edge? Tell us what you're imagining.</p><p><strong>FORGE BRANDS</strong><br>We Shape Ideas. We Forge Identities.</p></div>
+        <form class="contact-form" id="contactForm">
+          <input name="name" placeholder="Your full name" aria-label="Your full name" required>
+          <input name="email" type="email" placeholder="Your email address" aria-label="Your email address" required>
+          <input name="company" placeholder="Company / brand (optional)" aria-label="Company or brand">
+          <select name="service" aria-label="Service required" required><option value="">Select a service</option><option>Brand identity & strategy</option><option>2D graphic design</option><option>3D design & visualisation</option><option>Social media & digital design</option><option>Packaging & merchandise</option><option>Motion graphics</option><option>Other / Not sure yet</option></select>
+          <textarea name="message" placeholder="Tell us a little about your project..." aria-label="Project description" required></textarea>
+          <button class="btn" type="submit">Prepare project enquiry ↗</button>
+          <small style="color:#666">This form opens your email app. Add your real business email in the code before publishing.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-row"><a class="brand" href="#home"><span class="brand-mark">✳</span><span>FORGE<small>BRANDS</small></span></a><div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></div><div class="footer-note">© <span id="year"></span> FORGE BRANDS. Built on ideas.</div></div></footer>
+
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+    navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      const CONTACT_EMAIL='YOUR_EMAIL_ADDRESS_HERE';
+      if(CONTACT_EMAIL==='YOUR_EMAIL_ADDRESS_HERE'){alert('The website owner needs to add their business email address in the index.html code first.');return;}
+      const d=new FormData(this);
+      const subject=encodeURIComponent('New FORGE BRANDS project enquiry — '+d.get('service'));
+      const body=encodeURIComponent('Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nCompany: '+d.get('company')+'\nService: '+d.get('service')+'\n\nProject details:\n'+d.get('message'));
+      window.location.href='mailto:'+CONTACT_EMAIL+'?subject='+subject+'&body='+body;
+    });
+  </script>
+</body>
+</html>
