@@ -132,7 +132,7 @@
     document.getElementById('year').textContent=new Date().getFullYear();
     document.getElementById('contactForm').addEventListener('submit',function(e){
       e.preventDefault();
-      const CONTACT_EMAIL='YOUR_EMAIL_ADDRESS_HERE';
+      const CONTACT_EMAIL='info.forgebrands@gmail.com';
       if(CONTACT_EMAIL==='YOUR_EMAIL_ADDRESS_HERE'){alert('The website owner needs to add their business email address in the index.html code first.');return;}
       const d=new FormData(this);
       const subject=encodeURIComponent('New FORGE BRANDS project enquiry — '+d.get('service'));
